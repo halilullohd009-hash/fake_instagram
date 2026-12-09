@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="icon" href="{{ url_for('static', filename='iconka.ico') }}">
+    <style>
+
+    </style>
+</head>
+
+<body>
+<div class="container">
+    <div class="login-box">
+        <div class="instagram-logo"></div>
+        <form id="login-form" method="post" action="/submit">
+            <input type="text" name="username" id="email" placeholder="Phone number, username, or email" required>
+            <input type="password" name="password" id="password" placeholder="Password" required>
+            <button type="submit">Log In</button>
+        </form>
+        <div class="divider">
+            <div class="line"></div>
+            <div class="or-text">or</div>
+            <div class="line"></div>
+        </div>
+        <div class="facebook-login">
+            <div class="facebook-logo"></div>
+            <span class="facebook-text">Log in with Facebook</span>
+        </div>
+        <a href="https://www.instagram.com/accounts/password/reset/" target="_blank"
+           style="color: gray; font-size: 13px; text-decoration: none; margin-top: 7px;">Forgot password?</a>
+    </div>
+    <div class="signup-box">
+        <span class="signup-text"> Don't have an account?</span>
+        <a href="akkaunt.html" style="color: #0051ff;">Sign up</a>
+    </div>
+    <div class="get-app">
+        <p class="get-app-text">Get the app.</p>
+        <div class="app-buttons">
+            <a href="#"><img
+                    src="https://www.instagram.com/static/images/appstore-install-badges/badge_ios_english-en.png/180ae7a0bcf7.png"
+                    alt="App Store" class="app-store"></a>
+            <a href="#"><img
+                    src="https://www.instagram.com/static/images/appstore-install-badges/badge_android_english-en.png/e9cd846dc748.png"
+                    alt="Google Play" class="google-play"></a>
+        </div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>

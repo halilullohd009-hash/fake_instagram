@@ -1,0 +1,175 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fafafa;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem;
+        }
+
+        .container {
+            max-width: 350px;
+            width: 100%;
+        }
+
+        .login-box {
+            background-color: white;
+            border: 1px solid #dbdbdb;
+            padding: 2rem 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 0.75rem;
+        }
+
+        .instagram-logo {
+            background-image: url('https://www.instagram.com/static/images/web/logged_out_wordmark.png/7a252de00b20.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            height: 51px;
+            width: 175px;
+            margin-bottom: 1rem;
+        }
+
+        form {
+            width: 80%;
+            max-width: 268px;
+            margin-top: 1.5rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        input {
+            font-size: 12px;
+            width: 100%;
+            margin-bottom: 0.5rem;
+            border-radius: 3px;
+            border: 1px solid #dbdbdb;
+            background-color: #fafafa;
+            padding: 9px 8px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #a8a8a8;
+        }
+
+        input::placeholder {
+            color: #8e8e8e;
+        }
+
+        #password {
+            margin-bottom: 1rem;
+        }
+
+        button[type="submit"] {
+            font-size: 14px;
+            text-align: center;
+            background-color: #0095f6;
+            color: white;
+            padding: 7px 0;
+            border-radius: 4px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            width: 80%;
+            max-width: 268px;
+            margin-top: 1rem;
+        }
+
+        .line {
+            flex-grow: 1;
+            height: 1px;
+            background-color: #dbdbdb;
+        }
+
+        .or-text {
+            padding: 0 1rem;
+            font-size: 13px;
+            color: #8e8e8e;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .facebook-login {
+            margin-top: 1rem;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .facebook-logo {
+            background-repeat: no-repeat;
+            background-position: -414px -259px;
+            background-size: 569px 521px;
+            width: 16px;
+            height: 16px;
+            margin-right: 8px;
+        }
+
+        .facebook-text {
+            font-size: 14px;
+            color: #0051ff;
+            font-weight: 600;
+        }
+
+        .forgot-password {
+            font-size: 12px;
+            color: #385185;
+            margin-top: 1rem;
+            text-decoration: none;
+        }
+
+        .signup-box {
+            background-color: white;
+            border: 1px solid #dbdbdb;
+            text-align: center;
+            width: 100%;
+            padding: 1rem 0;
+        }
+
+        .signup-text {
+            font-size: 14px;
+        }
+
+        .signup-link {
+            color: #0095f6;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .get-app {
+            margin-top: 1.25rem;
+            text-align: center;
+        }
+
+        .get-app-text {
+            font-size: 14px;
+        }
+
+        .app-buttons {
+            display: flex;
+            justify-content: center;
+            margin-top: 0.75rem;
+            gap: 0.5rem;
+        }
+
+        .app-store,
+        .google-play {
+            height: 40px;
+        }
